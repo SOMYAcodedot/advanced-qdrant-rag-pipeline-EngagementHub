@@ -1,0 +1,12 @@
+azure-storage-blob
+openai
+langchain-text-splitters
+PyMuPDF
+qdrant-client
+sentence-transformers
+Pillow
+python-dotenv
+tiktoken
+
+
+pip install sentence-transformers torch
